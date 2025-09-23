@@ -41,6 +41,7 @@ header {
     margin-right: 20px;
     margin-bottom: 16px;
     color: white;
+    padding: 16px; /* I just added this */
 }
 /*
 @media (condition) {
@@ -85,4 +86,8 @@ QUCIK TASK:
     }
 }
 
-
+@media (max-width: 400px) {
+    .project-item {
+        width: 200px;
+    }
+}
